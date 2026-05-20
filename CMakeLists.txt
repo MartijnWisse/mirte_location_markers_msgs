@@ -18,6 +18,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/StorePose.srv"
   "srv/MoveForward.srv"
   "srv/RotateCCW.srv"
+  "srv/ListStoredPoses.srv"
   DEPENDENCIES geometry_msgs
 )
 

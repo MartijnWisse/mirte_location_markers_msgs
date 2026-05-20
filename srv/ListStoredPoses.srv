@@ -1,0 +1,4 @@
+---
+bool success
+string[] pose_names
+string message
